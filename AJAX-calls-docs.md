@@ -12,7 +12,7 @@ Callback function used for ajax requests where the user has input a some text.
 
 Post attributes
 
-* action - 'wp_chatbot_converse' - for the php callback
+* action - `wp_chatbot_converse` - for the php callback
 * message - input message from the user. Clear text, no html.
 
 ### Output
@@ -22,7 +22,7 @@ JSON formatted text
 {
 "response_code":"OK",
 "response":[ { 
-  "type" : "text"
+  "type" : "text",
   "message" : "Do you prefer books or TV?"
   } ],
 "response_to":"saf",
@@ -48,7 +48,7 @@ Only a limited amount is supportet atm.
 
 ```json
 { 
-  "type" : "text"
+  "type" : "text",
   "message" : "Do you prefer books or TV?"
 }```
 
@@ -56,6 +56,6 @@ Only a limited amount is supportet atm.
 
 ```json
 { 
-  "type" : "error"
+  "type" : "error",
   "message" : "Not able to reach the external API."
 }```
