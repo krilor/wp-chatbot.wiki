@@ -17,16 +17,45 @@ Post attributes
 
 ### Output
 JSON formatted text
+
 ```json
 {
 "response_code":"OK",
-"response":["Do you prefer books or TV?"],
+"response":[ { 
+  "type" : "text"
+  "message" : "Do you prefer books or TV?"
+  } ],
 "response_to":"saf",
 "user_id":"1e28f769b695b3f996d02fbe193ee099",
 "conv_id":"57e2668f96ecfde478632f1d00eda228"
 }
 ```
 
-* response_code
-** test
-** test
+* response_code - enumeration of response codes from the backend
+ * `RESPONSE` - the response contains a response
+ * `SILENT` - the response does not contain a response, but was processes successfully
+ * `ERROR` - something went wrong in while processing the message and contacting third party API
+* response - list of responses of different types. Each list item is its own object. Se below.
+* response_to - the original message that is responded to
+* user_id - current users unique id
+* conv_id - current session/conversations unique id
+
+#### Response types
+
+Only a limited amount is supportet atm.
+
+**Text** is used for plain text messages from the backend.
+
+```json
+{ 
+  "type" : "text"
+  "message" : "Do you prefer books or TV?"
+}```
+
+**Error** is only used then response_code is `ERROR`. Used for error messages, and are by default printed to the console.
+
+```json
+{ 
+  "type" : "error"
+  "message" : "Not able to reach the external API."
+}```
