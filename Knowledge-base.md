@@ -1,1 +1,1 @@
-# WP Chatbot WIKI
+# WP Chatbot knowledge base
