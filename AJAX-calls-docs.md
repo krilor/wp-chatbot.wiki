@@ -50,7 +50,8 @@ Only a limited amount is supportet atm.
 { 
   "type" : "text",
   "message" : "Do you prefer books or TV?"
-}```
+}
+```
 
 **Error** is only used then response_code is `ERROR`. Used for error messages, and are by default printed to the console.
 
@@ -58,4 +59,5 @@ Only a limited amount is supportet atm.
 { 
   "type" : "error",
   "message" : "Not able to reach the external API."
-}```
+}
+```
