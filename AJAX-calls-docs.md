@@ -19,10 +19,14 @@ Post attributes
 JSON formatted text
 ```json
 {
-"status":"OK",
+"response_code":"OK",
 "response":["Do you prefer books or TV?"],
 "response_to":"saf",
 "user_id":"1e28f769b695b3f996d02fbe193ee099",
 "conv_id":"57e2668f96ecfde478632f1d00eda228"
 }
 ```
+
+* response_code
+* * test
+* * test
