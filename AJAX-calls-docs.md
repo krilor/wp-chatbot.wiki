@@ -52,12 +52,3 @@ Only a limited amount is supportet atm.
   "message" : "Do you prefer books or TV?"
 }
 ```
-
-**Error** is only used then response_code is `ERROR`. Used for error messages, and are by default printed to the console.
-
-```json
-{ 
-  "type" : "error",
-  "message" : "Not able to reach the external API."
-}
-```
