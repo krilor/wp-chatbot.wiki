@@ -16,7 +16,7 @@ Post attributes
 * message - input message from the user. Clear text, no html.
 
 ### Output
-JSON formatted text
+JSON formatted text. Must allways include the application/json header info, so that it is automatically parsed in the response. Use e.g. `wp_send_json` function to print the objects.
 
 ```json
 {
