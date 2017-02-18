@@ -1,5 +1,3 @@
-# AJAX calls
-
 All ajax calls are made to the [admin-ajax.php](https://codex.wordpress.org/AJAX_in_Plugins) file. The locaion for that file is passed as a [wp_localize_script](https://developer.wordpress.org/reference/functions/wp_localize_script/) variable `ajax_url`.
 
 AJAX type must be `post`
