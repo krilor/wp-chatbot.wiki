@@ -9,7 +9,7 @@ The settings page is sectioned using tabs and sections. Tabs and sections has it
 3. One tab can have multiple sections with slug `wp-chatbot-section-[sectionslug]`
 4. One section should have its own setting `wp-chatbot-options-[sectionslug]`
 5. Each section has multiple fields.
-6. $page param for add_settings_section/field must be `wp-chatbot-options-[tabslug]`
+6. `$page` param for `add_settings_section/field` and `$option_group` for `register_setting` must be `wp-chatbot-options-[tabslug]`
 
 ## Adding a tab with setting
 
